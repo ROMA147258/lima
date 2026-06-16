@@ -1,0 +1,10 @@
+{
+  "appId": "pe.geolima.app",
+  "appName": "GeoLima",
+  "webDir": "dist",
+  "plugins": {
+    "CapacitorHttp": {
+      "enabled": true
+    }
+  }
+}
